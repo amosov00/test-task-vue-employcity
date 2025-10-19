@@ -1,0 +1,123 @@
+:root {
+  --bg: #0b1020;
+  --panel: #121936;
+  --panel-2: #1a2347;
+  --text: #e9edf5;
+  --muted: #9aa5c1;
+  --accent: #7aa2ff;
+  --accent-2: #35d0a7;
+  --danger: #ff6b6b;
+  --border: #2a3568;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#app {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto,
+    Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--text);
+  background: radial-gradient(
+    1200px 800px at 70% -10%,
+    #1e2857 0%,
+    #0b1020 40%,
+    #060914 100%
+  );
+}
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.card {
+  background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+.row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.spacer {
+  flex: 1;
+}
+input,
+select {
+  background: #0f1533;
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  border-radius: 10px;
+  outline: none;
+}
+button {
+  background: var(--accent);
+  border: none;
+  color: #09112b;
+  font-weight: 700;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+button.secondary {
+  background: #2e396e;
+  color: var(--text);
+}
+button.danger {
+  background: var(--danger);
+  color: #1b0505;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+th,
+td {
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--border);
+}
+th {
+  text-align: left;
+  user-select: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+tr:hover td {
+  background: rgba(255, 255, 255, 0.02);
+}
+.badge {
+  padding: 2px 8px;
+  border-radius: 9999px;
+  background: #253066;
+  border: 1px solid var(--border);
+  font-size: 12px;
+}
+.empty {
+  color: var(--muted);
+  text-align: center;
+  padding: 24px;
+}
+.muted {
+  color: var(--muted);
+}
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.link {
+  color: var(--accent-2);
+  text-decoration: none;
+}
